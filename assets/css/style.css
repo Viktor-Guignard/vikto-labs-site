@@ -892,6 +892,9 @@ textarea:focus-visible {
   color: var(--color-red);
 }
 .price-option p { margin: 0; }
+.price-option p + p { margin-top: 0.5rem; }
+.price-option a { font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.price-card.is-featured .price-option a { color: #fff; }
 .price-card.is-featured .price-option strong { color: #fff; }
 .price-secure {
   margin-top: 0.7rem;
@@ -1089,6 +1092,7 @@ textarea:focus-visible {
   max-height: 40rem; /* assez grand pour les réponses longues sur mobile */
   padding: var(--space-md) var(--space-md) var(--space-md); /* marge haute pour décoller le texte de la bordure */
 }
+.faq-answer a { color: var(--color-red-dark); text-decoration: underline; text-underline-offset: 2px; }
 
 /* ==========================================================================
    CTA FINAL
@@ -2958,6 +2962,14 @@ body.vl-choreo.vl-ready .hero .hero-visual { transition-delay: 0.55s; }
 .option-hint { min-height: 1.4em; font-size: 0.88rem; color: var(--color-gray-600); margin-bottom: 0.6rem; }
 .option-page .btn[disabled] { opacity: 0.4; cursor: not-allowed; pointer-events: none; }
 .option-secure { margin-top: 0.8rem; }
+.option-later {
+  margin-top: var(--space-lg); padding: 0.95rem 1.2rem;
+  border: 1px dashed var(--color-gray-400); border-radius: 14px;
+  font-size: 0.9rem; line-height: 1.5; color: var(--color-gray-600);
+}
+.option-later .price-option-tag { display: block; }
+.option-later p { margin: 0; }
+.option-later strong { color: var(--color-black); }
 .option-noscript { margin-top: var(--space-md); font-size: 0.9rem; }
 .option-back { margin-top: var(--space-lg); font-size: 0.9rem; text-align: center; color: var(--color-gray-600); }
 .option-back a { color: var(--color-red-dark); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }

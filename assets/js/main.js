@@ -184,6 +184,10 @@ const HELP_CENTER = [
         a: "Oui. La carte en anglais est comprise dans l'abonnement. Chaque langue supplémentaire (allemand, espagnol, italien…) coûte <strong>5,99&nbsp;€ HT par mois</strong> (7,19&nbsp;€ TTC), pour toutes vos cartes. L'option se choisit juste avant le paiement de la formule Site + menu synchronisé, avec le même engagement de 12&nbsp;mois&nbsp;; pour en ajouter plus tard, écrivez-nous."
       },
       {
+        q: "Et si je n'ai pas le temps de saisir ma nouvelle carte ?",
+        a: "Vous pouvez nous la confier. Une fois votre abonnement lancé, le <strong>changement de carte fait pour vous</strong> coûte <strong>45&nbsp;€ HT par support</strong> (une carte recto verso, un panneau extérieur, une carte des vins d'une feuille), jamais plus de 150&nbsp;€ HT par demande. Vous nous envoyez tout en une fois, par e-mail&nbsp;: nous mettons la nouvelle carte en ligne sous 2&nbsp;jours ouvrés, hors fermetures annoncées, et vous la relisez. Le site et le QR code suivent sans supplément.<br><br>Un prix à changer ou un plat épuisé reste gratuit&nbsp;: vous le faites vous-même."
+      },
+      {
         q: "Puis-je imprimer ma carte sur papier ?",
         a: "Oui&nbsp;: le menu numérique s'exporte en PDF prêt à imprimer pour vos cartes papier. Même contenu, zéro double saisie."
       },
@@ -219,6 +223,10 @@ const HELP_CENTER = [
       {
         q: "Le site apparaîtra-t-il sur Google ?",
         a: "Le site est conçu pour être correctement lu par les moteurs de recherche (structure, contenus, rapidité). Le référencement dépend ensuite de votre activité et de la concurrence locale&nbsp;; nous mettons toutes les bases techniques en place."
+      },
+      {
+        q: "Pouvez-vous mettre à jour ma fiche Google ?",
+        a: 'Oui, sur demande&nbsp;: la <strong>fiche Google remise en ordre</strong> coûte <strong>79&nbsp;€ HT</strong>, une seule fois. Nous mettons à jour vos horaires, vos photos et vos catégories, et le bouton «&nbsp;Menu&nbsp;» de Google ouvre votre carte à jour.<br><br>Pour intervenir, nous avons besoin d\'un accès à votre fiche&nbsp;: vous nous ajoutez comme gestionnaire (deux minutes, nous vous guidons), et nous nous retirons une fois le travail fait. Sans cet accès, la prestation ne peut pas être faite. Vous restez propriétaire de votre fiche.<br><br>Ne sont pas compris&nbsp;: la gestion mensuelle de la fiche, les réponses aux avis, la récupération d\'une fiche non revendiquée, ni aucune promesse de classement. Pour la demander, écrivez-nous depuis la <a href="contact.html">page contact</a>.'
       },
       {
         q: "Peut-on lier mes réseaux sociaux et mes avis Google ?",

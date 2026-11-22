@@ -14,7 +14,7 @@
 <link rel="preload" href="assets/fonts/Inter-latin-3.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/SpaceGrotesk-latin-5.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fonts.css?v=20260926e">
-<link rel="stylesheet" href="assets/css/style.css?v=20261116d">
+<link rel="stylesheet" href="assets/css/style.css?v=20261123a">
 </head>
 <body>
 <a href="#main" class="skip-link">Aller au contenu principal</a>
@@ -63,6 +63,11 @@
       <button type="submit" class="btn btn-primary btn-block btn-arrow" id="option-go" disabled>Continuer vers le paiement</button>
       <p class="price-secure option-secure">Paiement sécurisé par Stripe · prix hors taxes, TVA 20&nbsp;% en sus</p>
     </form>
+
+    <aside class="option-later" aria-label="Option disponible après la souscription">
+      <span class="price-option-tag">Par la suite</span>
+      <p>À ajouter après votre souscription, si vous le souhaitez&nbsp;: <strong>fiche Google remise en ordre, 79&nbsp;€ HT</strong>, une seule fois. Il vous suffira de nous écrire et de nous donner accès à votre fiche, dont vous restez propriétaire. Rien à décider maintenant.</p>
+    </aside>
 
     <noscript>
       <p class="option-noscript">JavaScript est désactivé. Choisissez directement&nbsp;:
@@ -138,7 +143,7 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261116d"></script>
+<script src="assets/js/main.js?v=20261123a"></script>
 <script>
 (function () {
   var form = document.getElementById("option-form");
