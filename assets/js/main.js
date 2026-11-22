@@ -136,7 +136,7 @@ const HELP_CENTER = [
       },
       {
         q: "Vos prix sont-ils HT ou TTC ?",
-        a: "Nos prix sont affichés <strong>hors taxes</strong>, TVA de 20&nbsp;% en sus&nbsp;:<br><br>• Site vitrine&nbsp;: 500&nbsp;€ HT → <strong>600&nbsp;€ TTC</strong><br>• Abonnement&nbsp;: 54&nbsp;€ HT → <strong>64,80&nbsp;€ TTC</strong>/mois<br>• Mise en place des cartes&nbsp;: 150&nbsp;€ HT → <strong>180&nbsp;€ TTC</strong>, une fois<br>• Langue supplémentaire&nbsp;: 5,99&nbsp;€ HT → <strong>7,19&nbsp;€ TTC</strong>/mois par langue<br><br>Une facture conforme est fournie à chaque paiement."
+        a: "Nos prix sont affichés <strong>hors taxes</strong>, TVA de 20&nbsp;% en sus&nbsp;:<br><br>• Site vitrine&nbsp;: 500&nbsp;€ HT → <strong>600&nbsp;€ TTC</strong><br>• Abonnement&nbsp;: 54&nbsp;€ HT → <strong>64,80&nbsp;€ TTC</strong>/mois<br>• Mise en place des cartes&nbsp;: 150&nbsp;€ HT → <strong>180&nbsp;€ TTC</strong>, une fois<br>• Langue supplémentaire&nbsp;: 5,99&nbsp;€ HT → <strong>7,19&nbsp;€ TTC</strong>/mois par langue<br>• Fiche Google remise en ordre&nbsp;: 79&nbsp;€ HT → <strong>94,80&nbsp;€ TTC</strong>, une fois<br>• Changement de carte fait pour vous&nbsp;: 45&nbsp;€ HT → <strong>54&nbsp;€ TTC</strong> par support, 150&nbsp;€ HT (<strong>180&nbsp;€ TTC</strong>) au plus par demande<br><br>Une facture conforme est fournie à chaque paiement."
       },
       {
         q: "Puis-je passer du site seul à la formule complète ?",
@@ -185,7 +185,7 @@ const HELP_CENTER = [
       },
       {
         q: "Et si je n'ai pas le temps de saisir ma nouvelle carte ?",
-        a: "Vous pouvez nous la confier. Une fois votre abonnement lancé, le <strong>changement de carte fait pour vous</strong> coûte <strong>45&nbsp;€ HT par support</strong> (une carte recto verso, un panneau extérieur, une carte des vins d'une feuille), jamais plus de 150&nbsp;€ HT par demande. Vous nous envoyez tout en une fois, par e-mail&nbsp;: nous mettons la nouvelle carte en ligne sous 2&nbsp;jours ouvrés, hors fermetures annoncées, et vous la relisez. Le site et le QR code suivent sans supplément.<br><br>Un prix à changer ou un plat épuisé reste gratuit&nbsp;: vous le faites vous-même."
+        a: 'Vous pouvez nous la confier. Une fois votre abonnement lancé, le <strong>changement de carte fait pour vous</strong> coûte <strong>45&nbsp;€ HT par support</strong> (une carte recto verso, un panneau extérieur, une carte des vins d\'une feuille), jamais plus de 150&nbsp;€ HT par demande. Vous nous envoyez tout en une fois, par e-mail&nbsp;: nous mettons la nouvelle carte en ligne sous 2&nbsp;jours ouvrés après réception de votre demande complète et de votre règlement, hors nos fermetures annoncées, et vous la relisez. Le site et le QR code suivent sans supplément.<br><br>Un prix à changer ou un plat épuisé reste gratuit&nbsp;: vous le faites vous-même.<br><br>Pour le demander, écrivez-nous par e-mail ou depuis la <a href="contact.html">page contact</a>.'
       },
       {
         q: "Puis-je imprimer ma carte sur papier ?",
@@ -267,7 +267,7 @@ const HELP_CENTER = [
       },
       {
         q: "Y a-t-il un contrat à signer ?",
-        a: 'La prestation est encadrée par nos <a href="cgv.html">conditions générales de vente</a>&nbsp;: périmètre, tarifs, engagement et résiliation. Vous les acceptez au moment de la commande, et rien n\'est mis en ligne sans votre validation.'
+        a: 'La prestation est encadrée par nos <a href="cgv.html">conditions générales de vente</a>&nbsp;: périmètre, tarifs, engagement et résiliation. Vous les acceptez au moment de la commande, et votre site n\'est pas mis en ligne sans votre validation.'
       },
       {
         q: "À qui appartiennent le site et le nom de domaine ?",

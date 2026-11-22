@@ -1089,7 +1089,7 @@ textarea:focus-visible {
   font-size: 0.94rem;
 }
 .faq-answer[data-open="true"] {
-  max-height: 40rem; /* assez grand pour les réponses longues sur mobile */
+  max-height: 52rem; /* assez grand pour les réponses longues sur mobile */
   padding: var(--space-md) var(--space-md) var(--space-md); /* marge haute pour décoller le texte de la bordure */
 }
 .faq-answer a { color: var(--color-red-dark); text-decoration: underline; text-underline-offset: 2px; }
