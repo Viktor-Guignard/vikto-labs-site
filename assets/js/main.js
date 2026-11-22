@@ -185,7 +185,7 @@ const HELP_CENTER = [
       },
       {
         q: "Et si je n'ai pas le temps de saisir ma nouvelle carte ?",
-        a: 'Vous pouvez nous la confier. Une fois votre abonnement lancé, le <strong>changement de carte fait pour vous</strong> coûte <strong>45&nbsp;€ HT par support</strong> (une carte recto verso, un panneau extérieur, une carte des vins d\'une feuille), jamais plus de 150&nbsp;€ HT par demande. Vous nous envoyez tout en une fois, par e-mail&nbsp;: nous mettons la nouvelle carte en ligne sous 2&nbsp;jours ouvrés après réception de votre demande complète et de votre règlement, hors nos fermetures annoncées, et vous la relisez. Le site et le QR code suivent sans supplément.<br><br>Un prix à changer ou un plat épuisé reste gratuit&nbsp;: vous le faites vous-même.<br><br>Pour le demander, écrivez-nous par e-mail ou depuis la <a href="contact.html">page contact</a>.'
+        a: 'Vous pouvez nous la confier. Une fois votre abonnement lancé, le <strong>changement de carte fait pour vous</strong> coûte <strong>45&nbsp;€ HT par support</strong> (une carte recto verso, un panneau extérieur, une carte des vins d\'une feuille), jamais plus de 150&nbsp;€ HT par demande. Vous nous envoyez tout en une fois, par e-mail&nbsp;: nous préparons la nouvelle carte sous 2&nbsp;jours ouvrés après réception de votre demande complète et de votre règlement, hors nos fermetures annoncées. Vous la relisez, puis nous la mettons en ligne. Le site et le QR code suivent sans supplément.<br><br>Un prix à changer ou un plat épuisé reste gratuit&nbsp;: vous le faites vous-même.<br><br>Pour le demander, écrivez-nous par e-mail ou depuis la <a href="contact.html">page contact</a>.'
       },
       {
         q: "Puis-je imprimer ma carte sur papier ?",
@@ -267,7 +267,7 @@ const HELP_CENTER = [
       },
       {
         q: "Y a-t-il un contrat à signer ?",
-        a: 'La prestation est encadrée par nos <a href="cgv.html">conditions générales de vente</a>&nbsp;: périmètre, tarifs, engagement et résiliation. Vous les acceptez au moment de la commande, et votre site n\'est pas mis en ligne sans votre validation.'
+        a: 'La prestation est encadrée par nos <a href="cgv.html">conditions générales de vente</a>&nbsp;: périmètre, tarifs, engagement et résiliation. Vous les acceptez au moment de la commande, et rien n\'est mis en ligne sans votre validation.'
       },
       {
         q: "À qui appartiennent le site et le nom de domaine ?",
