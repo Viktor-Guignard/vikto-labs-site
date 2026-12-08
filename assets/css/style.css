@@ -406,6 +406,66 @@ textarea:focus-visible {
 .hero-alt { flex-basis: 100%; margin: 0.2rem 0 0; font-size: 0.92rem; color: var(--color-gray-600); }
 .hero-inner--solo .hero-alt { text-align: center; }
 .hero-alt a, .final-alt a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---- Bande photographique du hero ----
+   Trois situations de salle, même hauteur quel que soit le cadrage d'origine :
+   object-fit découpe, object-position choisit ce qu'on garde (le visage, la
+   table, l'assiette). Aucun service tiers : les images sont hébergées ici. */
+.hero-photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-sm);
+  margin-top: var(--space-xl);
+}
+.hero-photo {
+  margin: 0;
+  position: relative;
+}
+.hero-photo img {
+  display: block;
+  width: 100%;
+  /* height:auto est indispensable : sans lui l'attribut HTML height="771"
+     fixe la hauteur et neutralise l'aspect-ratio. */
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  background: var(--color-gray-100);
+}
+/* on garde le visage en haut, la table dans sa moitié basse */
+.hero-photo:nth-child(1) img { object-position: center 18%; }
+.hero-photo:nth-child(2) img { object-position: center 50%; }
+.hero-photo:nth-child(3) img { object-position: center 62%; }
+
+.hero-photo figcaption {
+  margin-top: 0.7rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--color-gray-600);
+  text-align: left;
+}
+.hero-photo:nth-child(2) figcaption::before {
+  content: "";
+  display: inline-block;
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--color-red);
+  margin-right: 0.5rem;
+  vertical-align: 0.1em;
+}
+
+/* Tablette : la troisième passe dessous, en pleine largeur */
+@media (max-width: 900px) {
+  .hero-photos { grid-template-columns: repeat(2, 1fr); }
+  .hero-photo:nth-child(3) { grid-column: 1 / -1; }
+  .hero-photo:nth-child(3) img { aspect-ratio: 21 / 9; }
+}
+/* Téléphone : une seule colonne, cadrage plus large pour rester lisible */
+@media (max-width: 600px) {
+  .hero-photos { grid-template-columns: 1fr; gap: var(--space-md); margin-top: var(--space-lg); }
+  .hero-photo img { aspect-ratio: 16 / 10; }
+  .hero-photo:nth-child(3) img { aspect-ratio: 16 / 10; }
+  .hero-photo figcaption { text-align: center; }
+}
 .hero-alt a { color: var(--color-black); }
 .hero-alt a:hover { color: var(--color-red-dark); }
 .final-alt { margin: var(--space-md) auto 0 !important; font-size: 0.95rem !important; }
