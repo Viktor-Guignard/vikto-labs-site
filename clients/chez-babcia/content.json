@@ -37,8 +37,8 @@
     "ctaMore": "Voir les spécialités",
     "closesLabel": "Fermeture à",
     "image": {
-      "src": "",
-      "alt": "",
+      "src": "assets/img/vitrine.avif",
+      "alt": "Brioches roulées au pavot en vitrine, la rue en arrière-plan",
       "placeholder": "La devanture ou la vitrine"
     }
   },
@@ -52,8 +52,8 @@
       "hint": "prononcez « pontch-ki »",
       "text": "Le beignet polonais dans sa version traditionnelle, à la rose. La spécialité de la maison.",
       "image": {
-        "src": "",
-        "alt": "",
+        "src": "assets/img/paczki.avif",
+        "alt": "Un pączek glacé posé sur une ardoise, devant un plateau de pączki",
         "placeholder": "Les pączki à la rose"
       }
     },
@@ -61,22 +61,22 @@
       {
         "title": "Pains",
         "text": "Le rayon boulangerie, pour le pain de tous les jours.",
-        "image": { "src": "", "alt": "", "placeholder": "Pains" }
+        "image": { "src": "assets/img/pains.avif", "alt": "Miche de pain à la croûte farinée, sur une grille", "placeholder": "Pains" }
       },
       {
         "title": "Viennoiseries",
         "text": "Pour le petit-déjeuner comme pour le goûter.",
-        "image": { "src": "", "alt": "", "placeholder": "Viennoiseries" }
+        "image": { "src": "assets/img/viennoiseries.avif", "alt": "Brioche tressée dorée, posée sur une ardoise", "placeholder": "Viennoiseries" }
       },
       {
         "title": "Pâtisseries",
         "text": "La vitrine sucrée de la maison.",
-        "image": { "src": "", "alt": "", "placeholder": "Pâtisseries" }
+        "image": { "src": "assets/img/patisseries.avif", "alt": "Cakes décorés alignés sur des planches en bois", "placeholder": "Pâtisseries" }
       },
       {
         "title": "Sandwichs",
         "text": "Pour déjeuner sur le pouce.",
-        "image": { "src": "", "alt": "", "placeholder": "Sandwichs" }
+        "image": { "src": "assets/img/sandwichs.avif", "alt": "Sandwichs garnis de crudités dans la vitrine réfrigérée", "placeholder": "Sandwichs" }
       }
     ],
     "confirm": [
@@ -91,8 +91,8 @@
     "title": "L'épicerie polonaise",
     "text": "En plus de la boulangerie, Chez Babcia propose une épicerie polonaise : de quoi rapporter un peu de Pologne à la maison.",
     "image": {
-      "src": "",
-      "alt": "",
+      "src": "assets/img/epicerie.avif",
+      "alt": "Étagères de l'épicerie : bocaux, conserves et biscuits polonais",
       "placeholder": "Le rayon épicerie"
     },
     "confirm": [
@@ -149,6 +149,7 @@
     ],
     "credit": "Site réalisé par",
     "creditName": "Vikto Labs",
-    "creditUrl": "https://vikto-labs.fr/"
+    "creditUrl": "https://vikto-labs.fr/",
+    "photoNote": "Photos : Instagram @chezbabcia.paris"
   }
 }

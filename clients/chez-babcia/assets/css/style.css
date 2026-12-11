@@ -424,6 +424,7 @@ h2 { font-size: clamp(2rem, 8.4vw, 3.25rem); text-wrap: balance; }
   border-top: 1px solid rgba(235, 220, 187, 0.25);
   font-size: 0.9375rem; color: var(--wheat);
 }
+.foot__note { font-size: 0.8125rem; opacity: 0.85; }
 .foot__credit a { color: var(--cream); font-weight: 600; text-underline-offset: 0.2em; display: inline-block; padding: 0.75rem 0; }
 
 /* ---------- À partir de la tablette ---------- */
