@@ -1,0 +1,154 @@
+{
+  "_aide": "Tout le contenu du site se modifie dans ce fichier. Gardez les guillemets et les virgules. Pour une photo : déposez-la dans assets/img/ puis écrivez son chemin dans \"src\" (ex. \"assets/img/paczki.webp\") et décrivez-la dans \"alt\". Une liste \"confirm\" vide ([]) fait disparaître son bloc « À confirmer ».",
+
+  "meta": {
+    "title": "Chez Babcia — Boulangerie franco-polonaise, Paris 15e",
+    "description": "Chez Babcia, boulangerie franco-polonaise au 134 rue Saint-Charles, Paris 15e : pains, viennoiseries, pâtisseries, sandwichs, épicerie polonaise et pączki traditionnels à la rose.",
+    "demo": true,
+    "demoBanner": "Maquette de démonstration — Vikto Labs"
+  },
+
+  "business": {
+    "name": "Chez Babcia",
+    "type": "Boulangerie franco-polonaise",
+    "byline": "by Lukasz Kucharski",
+    "signature": "Première boulangerie franco-polonaise de Paris",
+    "street": "134 rue Saint-Charles",
+    "postalCode": "75015",
+    "city": "Paris",
+    "country": "FR",
+    "closes": "20h30",
+    "url": "",
+    "instagram": {
+      "handle": "@chezbabcia.paris",
+      "url": "https://www.instagram.com/chezbabcia.paris/"
+    },
+    "rating": {
+      "value": "4,7",
+      "count": "110",
+      "source": "avis Google"
+    }
+  },
+
+  "hero": {
+    "kicker": "Witamy !",
+    "kickerGloss": "Bienvenue",
+    "ctaRoute": "Itinéraire",
+    "ctaMore": "Voir les spécialités",
+    "closesLabel": "Fermeture à",
+    "image": {
+      "src": "",
+      "alt": "",
+      "placeholder": "La devanture ou la vitrine"
+    }
+  },
+
+  "specialites": {
+    "eyebrow": "Nos spécialités",
+    "title": "Deux traditions, une même vitrine",
+    "vedette": {
+      "label": "Le produit phare",
+      "title": "Pączki à la rose",
+      "hint": "prononcez « pontch-ki »",
+      "text": "Le beignet polonais dans sa version traditionnelle, à la rose. La spécialité de la maison.",
+      "image": {
+        "src": "",
+        "alt": "",
+        "placeholder": "Les pączki à la rose"
+      }
+    },
+    "items": [
+      {
+        "title": "Pains",
+        "text": "Le rayon boulangerie, pour le pain de tous les jours.",
+        "image": { "src": "", "alt": "", "placeholder": "Pains" }
+      },
+      {
+        "title": "Viennoiseries",
+        "text": "Pour le petit-déjeuner comme pour le goûter.",
+        "image": { "src": "", "alt": "", "placeholder": "Viennoiseries" }
+      },
+      {
+        "title": "Pâtisseries",
+        "text": "La vitrine sucrée de la maison.",
+        "image": { "src": "", "alt": "", "placeholder": "Pâtisseries" }
+      },
+      {
+        "title": "Sandwichs",
+        "text": "Pour déjeuner sur le pouce.",
+        "image": { "src": "", "alt": "", "placeholder": "Sandwichs" }
+      }
+    ],
+    "confirm": [
+      "Les pains, viennoiseries et pâtisseries à mettre en avant",
+      "Les spécialités polonaises à citer en plus des pączki",
+      "Les prix, si vous souhaitez les afficher"
+    ]
+  },
+
+  "epicerie": {
+    "eyebrow": "À emporter",
+    "title": "L'épicerie polonaise",
+    "text": "En plus de la boulangerie, Chez Babcia propose une épicerie polonaise : de quoi rapporter un peu de Pologne à la maison.",
+    "image": {
+      "src": "",
+      "alt": "",
+      "placeholder": "Le rayon épicerie"
+    },
+    "confirm": [
+      "Les familles de produits proposées",
+      "Les produits ou marques à mettre en avant"
+    ]
+  },
+
+  "histoire": {
+    "eyebrow": "La maison",
+    "title": "L'histoire",
+    "text": "Chez Babcia est une boulangerie franco-polonaise installée au 134 rue Saint-Charles, dans le 15e arrondissement de Paris. En polonais, « babcia » veut dire « mamie ». La maison est signée Lukasz Kucharski.",
+    "confirm": [
+      "Votre histoire, en quelques lignes et avec vos mots",
+      "L'année d'ouverture",
+      "L'orthographe souhaitée du nom (Lukasz ou Łukasz)"
+    ]
+  },
+
+  "infos": {
+    "eyebrow": "Nous trouver",
+    "title": "Infos pratiques",
+    "addressLabel": "Adresse",
+    "hoursLabel": "Horaires",
+    "reviewsLabel": "Avis",
+    "mapOpen": "Afficher la carte",
+    "mapNote": "La carte Google Maps ne se charge qu'à votre demande.",
+    "confirm": [
+      "Jours et heure d'ouverture",
+      "Jour(s) de fermeture",
+      "Téléphone",
+      "Accès (métro, bus)"
+    ]
+  },
+
+  "instagram": {
+    "eyebrow": "Instagram",
+    "title": "La boutique au jour le jour",
+    "quote": "Witamy Chez Babcia !",
+    "text": "Retrouvez Chez Babcia sur Instagram.",
+    "cta": "Ouvrir Instagram"
+  },
+
+  "footer": {
+    "salut": "Smacznego !",
+    "salutGloss": "Bon appétit",
+    "legalTitle": "Mentions légales",
+    "legalConfirm": [
+      "Raison sociale et forme juridique",
+      "SIRET",
+      "Adresse du siège",
+      "Directeur de la publication",
+      "Hébergeur du site"
+    ],
+    "credit": "Site réalisé par",
+    "creditName": "Vikto Labs",
+    "creditUrl": "https://vikto-labs.fr/"
+  }
+}
