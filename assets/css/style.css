@@ -455,7 +455,7 @@ textarea:focus-visible {
 }
 
 /* Tablette : la troisième passe dessous, en pleine largeur */
-@media (max-width: 900px) {
+@media (max-width: 740px) {
   .hero-photos { grid-template-columns: 800fr 1028fr; }
   .hero-photo:nth-child(3) { grid-column: 1 / -1; }
   .hero-photo:nth-child(3) img { aspect-ratio: 21 / 9; }
@@ -920,7 +920,7 @@ textarea:focus-visible {
 .price-mention { font-size: 0.9rem; color: var(--color-gray-600); margin-bottom: var(--space-md); }
 .price-card.is-featured .price-mention { color: var(--color-gray-200); }
 .price-mention-alt { font-weight: 600; font-size: 0.85rem; margin-top: -0.6rem; margin-bottom: var(--space-md); }
-.price-card ul { display: grid; gap: 0.65rem; margin-bottom: var(--space-lg); flex-grow: 1; }
+.price-card ul { display: grid; gap: 0.65rem; margin-bottom: var(--space-lg); flex-grow: 1; align-content: start; }
 .price-card li {
   font-size: 0.92rem;
   display: flex;
@@ -3033,3 +3033,38 @@ body.vl-choreo.vl-ready .hero .hero-visual { transition-delay: 0.55s; }
 .option-noscript { margin-top: var(--space-md); font-size: 0.9rem; }
 .option-back { margin-top: var(--space-lg); font-size: 0.9rem; text-align: center; color: var(--color-gray-600); }
 .option-back a { color: var(--color-red-dark); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+
+/* ==========================================================================
+   ÉCRANS INTERMÉDIAIRES : iPhone Duo ouvert, tablettes, petits portables
+   ========================================================================== */
+/* Moins de vide entre les parties dès que l'écran n'est plus un grand ordinateur */
+@media (max-width: 1100px) {
+  .section { padding: var(--space-2xl) 0; }
+  .hero { padding-bottom: var(--space-2xl); }
+}
+@media (max-width: 600px) {
+  .section { padding: 4.5rem 0; }
+  .hero { padding: var(--space-xl) 0; }
+}
+/* Large mais bas (Duo ouvert à l'horizontale) : l'en-tête et les marges se
+   resserrent pour laisser la hauteur au contenu */
+@media (min-width: 701px) and (max-height: 760px) and (orientation: landscape) {
+  .header-inner { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+  .header-inner .btn { padding-top: 0.7rem; padding-bottom: 0.7rem; }
+  .hero, .hero.hero--solo { padding: 3rem 0; }
+  .hero-photos { margin-top: 2.5rem; }
+  .section { padding: 4rem 0; }
+  .section-head { margin-bottom: 2.5rem; }
+}
+/* Très petits téléphones : les cartes de prix ne dépassent plus à droite */
+@media (max-width: 380px) {
+  .price-card { min-width: 0; padding: var(--space-md); }
+  .pricing-grid, .live-demo { grid-template-columns: minmax(0, 1fr); }
+}
+/* Bouton d'aide plus discret : il cachait les « + » des questions */
+@media (max-width: 1000px) {
+  .vl-chat-launcher { width: 46px; height: 46px; right: 10px; bottom: 14px; }
+}
+@media (min-width: 701px) and (max-width: 1000px) {
+  .faq-list { padding-right: 24px; }
+}
