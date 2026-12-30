@@ -413,7 +413,8 @@ textarea:focus-visible {
    table, l'assiette). Aucun service tiers : les images sont hébergées ici. */
 .hero-photos {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  /* largeur proportionnelle au format de chaque photo : même hauteur partout */
+  grid-template-columns: 800fr 1028fr 1028fr;
   gap: var(--space-sm);
   margin-top: var(--space-xl);
 }
@@ -432,10 +433,10 @@ textarea:focus-visible {
   border-radius: var(--radius-lg);
   background: var(--color-gray-100);
 }
-/* on garde le visage en haut, la table dans sa moitié basse */
-.hero-photo:nth-child(1) img { object-position: center 18%; }
+/* le restaurateur reste entier (cheveux et téléphone), la table garde le bas */
+.hero-photo:nth-child(1) img { aspect-ratio: 800 / 771; }
 .hero-photo:nth-child(2) img { object-position: center 50%; }
-.hero-photo:nth-child(3) img { object-position: center 62%; }
+.hero-photo:nth-child(3) img { object-position: center 100%; }
 
 .hero-photo figcaption {
   margin-top: 0.7rem;
@@ -455,15 +456,14 @@ textarea:focus-visible {
 
 /* Tablette : la troisième passe dessous, en pleine largeur */
 @media (max-width: 900px) {
-  .hero-photos { grid-template-columns: repeat(2, 1fr); }
+  .hero-photos { grid-template-columns: 800fr 1028fr; }
   .hero-photo:nth-child(3) { grid-column: 1 / -1; }
   .hero-photo:nth-child(3) img { aspect-ratio: 21 / 9; }
 }
 /* Téléphone : une seule colonne, cadrage plus large pour rester lisible */
 @media (max-width: 600px) {
   .hero-photos { grid-template-columns: 1fr; gap: var(--space-md); margin-top: var(--space-lg); }
-  .hero-photo img { aspect-ratio: 16 / 10; }
-  .hero-photo:nth-child(3) img { aspect-ratio: 16 / 10; }
+  .hero-photo:nth-child(3) img { aspect-ratio: 4 / 3; }
   .hero-photo figcaption { text-align: center; }
 }
 .hero-alt a { color: var(--color-black); }
