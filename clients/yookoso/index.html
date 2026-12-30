@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#6A7726">
+<title>Yookoso, la carte (maquette)</title>
+<link rel="icon" href="img/logo.jpg">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#F6EFE1;color:#1F1B1C;font-family:"Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif;line-height:1.35}
+[hidden]{display:none!important}
+.maq{background:#6A7726;color:#fff;text-align:center;font-size:13px;font-weight:600;padding:8px 16px}
+header{text-align:center;padding:26px 20px 12px}
+header img{width:104px;height:104px;border-radius:50%;display:block;margin:0 auto 12px}
+h1,h2{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+h1{font-size:29px;font-weight:700}
+header p{color:#5E6A20;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-top:5px}
+.zone{position:sticky;top:0;z-index:2;background:#F6EFE1;border-bottom:1px solid #D5CCB0;padding-top:env(safe-area-inset-top)}
+.tabs{display:flex;justify-content:center;gap:7px;padding:11px 12px 10px}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.tabs button{padding:0 18px;min-height:44px;border-radius:30px;border:0;background:#E6E2C6;font-size:15px;font-weight:600;white-space:nowrap}
+.tabs [aria-selected=true]{background:#5E6A20;color:#fff}
+.jump{display:flex;justify-content:center;gap:7px;padding:0 12px 11px}
+.jump button{min-height:36px;padding:0 14px;border-radius:20px;border:1px solid #B9BE92;background:none;color:#4C5718;font-size:13px;font-weight:600;white-space:nowrap}
+button:focus-visible{outline:3px solid #1F1B1C;outline-offset:2px}
+main{max-width:640px;margin:0 auto;padding:0 18px 20px}
+section{padding-top:28px;scroll-margin-top:112px}
+h2{color:#5E6A20;font-size:22px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;border-bottom:1px solid #9DA45F;padding-bottom:7px}
+.note{color:#5D564F;font-size:14.5px;font-style:italic;margin-top:8px}
+ul{list-style:none}
+li{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid #DFD6C0}
+li>div{flex:1;min-width:0}
+h3{font-size:17px;font-weight:600}
+li p{color:#5D564F;font-size:14.5px;margin-top:1px}
+li b{font-size:17px;font-weight:700;color:#5E6A20;white-space:nowrap;font-variant-numeric:tabular-nums}
+.im img{width:108px;height:80px;object-fit:contain;flex:none;margin-left:-4px}
+.gr{display:block;padding:16px 0 18px}
+.gr img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;display:block;margin-bottom:12px}
+.gr .l{display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+#haut{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));width:48px;height:48px;border-radius:50%;border:1px solid #B9BE92;background:#FFFDF6;color:#4C5718;font-size:21px;opacity:0;visibility:hidden;transition:opacity .2s}
+#haut.on{opacity:1;visibility:visible}
+footer{max-width:640px;margin:0 auto;padding:12px 18px 80px;color:#5D564F;font-size:13.5px;text-align:center}
+@media (max-width:350px){.tabs button{padding:0 13px;font-size:14px}}
+</style>
+</head>
+<body>
+<p class="maq">Maquette. Ce n’est pas la carte officielle du restaurant.</p>
+<header><img src="img/logo.jpg" alt="Logo Yookoso Montreuil"><h1>Yookoso</h1><p>Montreuil · Salon de thé japonais</p></header>
+<div class="zone"><div class="tabs" role="tablist" aria-label="Les cartes"><button role="tab" id="t-midi" aria-controls="midi" aria-selected="true">Midi</button><button role="tab" id="t-desserts" aria-controls="desserts" aria-selected="false">Desserts</button><button role="tab" id="t-vendredi" aria-controls="vendredi" aria-selected="false">Vendredi soir</button></div><div class="jump" id="jump"></div></div>
+<main>
+<div id="midi" role="tabpanel" aria-labelledby="t-midi"><section><h2>Le midi</h2><ul><li class="gr"><img src="img/midi1.jpg" alt=""><div class="l"><h3>Menu midi 2 onigiri</h3><b>14,50 €</b></div><p>2 onigiri au choix (viande, poisson ou légumes), soupe miso de saison, 2 accompagnements du jour, pickle maison</p></li><li class="gr"><img src="img/midi2.jpg" alt=""><div class="l"><h3>Menu midi du jour</h3><b>14,50 €</b></div><p>Plat végétarien, viande ou poisson selon le jour, avec les accompagnements du jour</p></li></ul></section></div>
+<div id="desserts" role="tabpanel" aria-labelledby="t-desserts" hidden><section data-j="pâtisseries"><h2>Pâtisseries</h2><p class="note">Prix sur place. Le prix à emporter est sous chaque dessert.</p><ul><li class="im"><img src="img/flan.jpg" alt="" loading="lazy"><div><h3>Flan</h3><p>Sésame noir ou matcha</p><p class="emp">À emporter 4,70 €</p></div><b>5,20 €</b></li><li class="im"><img src="img/chiffon.jpg" alt="" loading="lazy"><div><h3>Gâteau chiffon</h3><p class="emp">À emporter 4,50 €</p></div><b>5,00 €</b></li><li class="im"><img src="img/taiyaki.jpg" alt="" loading="lazy"><div><h3>Taiyaki</h3><p>Azuki (haricots rouges)</p><p class="emp">À emporter 4,00 €</p></div><b>5,00 €</b></li><li class="im"><img src="img/matcha.jpg" alt="" loading="lazy"><div><h3>Cake marbré matcha</h3><p>Glaçage matcha</p><p class="emp">À emporter 4,00 €</p></div><b>5,00 €</b></li><li class="im"><img src="img/hojicha.jpg" alt="" loading="lazy"><div><h3>Cake marbré hojicha</h3><p>Glaçage chocolat noir</p><p class="emp">À emporter 4,00 €</p></div><b>5,00 €</b></li><li class="im"><img src="img/cookie.jpg" alt="" loading="lazy"><div><h3>Cookie</h3><p>Matcha et sésame noir</p><p class="emp">À emporter 2,90 €</p></div><b>3,20 €</b></li><li class="im"><img src="img/verrine.jpg" alt="" loading="lazy"><div><h3>Verrine</h3><p>De gâteau chiffon</p><p class="emp">À emporter 4,50 €</p></div><b>5,00 €</b></li><li class="im"><img src="img/roule.jpg" alt="" loading="lazy"><div><h3>Gâteau roulé</h3><p>Mangue ou châtaigne</p><p class="emp">À emporter 5,00 €</p></div><b>5,50 €</b></li><li class="im"><img src="img/brownie.jpg" alt="" loading="lazy"><div><h3>Brownie mochi</h3><p>Au chocolat</p><p class="emp">À emporter 3,50 €</p></div><b>4,00 €</b></li><li class="im"><img src="img/financier.jpg" alt="" loading="lazy"><div><h3>Financier</h3><p>Sarrasin et chocolat noir</p><p class="emp">À emporter 2,50 €</p></div><b>3,00 €</b></li></ul></section><section data-j="mochis"><h2>Mochis et daifuku</h2><ul><li class="im"><img src="img/mochis.jpg" alt="" loading="lazy"><div><h3>Au choix</h3><p>Azuki, sésame noir, sésame noir et azuki, sésame noir et crème au lait de soja, matcha et crème au lait de soja. Parfums de saison selon disponibilité.</p><p class="emp">À emporter 3,50 €</p></div><b>4,50 €</b></li></ul></section><section data-j="glacés"><h2>Desserts glacés</h2><ul><li class="im"><img src="img/glaces.jpg" alt="" loading="lazy"><div><h3>Mochis glacés</h3><p>Vanille, sakura, mangue, yuzu, matcha ou sésame noir</p><p class="emp">À emporter 2,80 €</p></div><b>3,30 €</b></li><li class="im"><img src="img/creme.jpg" alt="" loading="lazy"><div><h3>Crème glacée</h3><p>2 petites boules, matcha ou sésame noir, avec chantilly et, selon disponibilité, quelques fruits frais</p><p class="emp">À emporter 3,50 €</p></div><b>4,00 €</b></li></ul></section></div>
+<div id="vendredi" role="tabpanel" aria-labelledby="t-vendredi" hidden><section data-j="tapas"><h2>Tapas</h2><p class="note">De 19 h à 22 h, dernier service à 21 h 30. Petites assiettes à partager.</p><ul><li><div><h3>Agedashi tofu</h3><p>Tofu frit, sauce dashi</p></div><b>6,50 €</b></li><li><div><h3>Aubergine marinée</h3><p>Gingembre râpé</p></div><b>6,50 €</b></li><li><div><h3>Inari, 2 pièces</h3><p>Poches de tofu frit, riz vinaigré et garnitures</p></div><b>7,50 €</b></li><li><div><h3>Edamame</h3><p>Fèves de soja</p></div><b>5,00 €</b></li><li><div><h3>Salade japonaise de pommes de terre</h3><p>Onsen tamago (œuf mi-cuit)</p></div><b>7,50 €</b></li><li><div><h3>Tataki de concombre</h3><p>Concombre assaisonné à la japonaise</p></div><b>5,00 €</b></li><li><div><h3>Imo mochi, 2 pièces</h3><p>Pomme de terre, fromage et sauce soja. Spécialité de Hokkaido.</p></div><b>6,50 €</b></li><li><div><h3>Mini tamago sando</h3></div><b>4,00 €</b></li><li><div><h3>Poulet karaage, 5 pièces</h3><p>Citron</p></div><b>8,00 €</b></li><li><div><h3>Porc mijoté, 2 pièces</h3><p>Œuf mariné et radis daikon</p></div><b>8,00 €</b></li><li><div><h3>Saumon mariné</h3><p>Avec ou sans cream cheese, au choix</p></div><b>8,00 €</b></li></ul></section><section data-j="alcools et cocktails"><h2>Alcools et cocktails</h2><p class="note">À déguster uniquement avec nos tapas.</p><ul><li><div><h3>Kirin, Sapporo ou Asahi</h3><p>Bière japonaise, 33 cl</p></div><b>5,50 €</b></li><li><div><h3>Saké de Saitama</h3><p>Verre 18 cl</p></div><b>8,50 €</b></li><li><div><h3>Saké, ochoko</h3></div><b>3,00 €</b></li><li><div><h3>Yuzushu, ochoko</h3></div><b>3,00 €</b></li><li><div><h3>Umeshu, ochoko</h3></div><b>3,00 €</b></li><li><div><h3>Yuzu Fizz</h3><p>Yuzu, eau gazeuse, menthe</p></div><b>7,00 €</b></li><li><div><h3>Saké Ryokucha</h3><p>Saké, thé vert japonais froid</p></div><b>7,00 €</b></li><li><div><h3>Umeshu Soda</h3><p>Umeshu, eau gazeuse, citron</p></div><b>7,00 €</b></li><li><div><h3>Momo Soda</h3><p>Liqueur de pêche japonaise, eau gazeuse, citron</p></div><b>7,00 €</b></li></ul><p class="note">L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p></section></div>
+</main>
+<footer>Maquette préparée par VIKTO LABS à partir des cartes publiées par Yookoso.</footer>
+<button id="haut" type="button" aria-label="Revenir en haut">↑</button>
+<script>
+const T=[...document.querySelectorAll('[role=tab]')],J=document.getElementById('jump'),H=document.getElementById('haut'),Z=document.querySelector('.zone');
+const doux=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+function ouvre(id,monte){T.forEach(t=>{const o=t.getAttribute('aria-controls')===id;t.setAttribute('aria-selected',o);t.tabIndex=o?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!o});
+ J.textContent='';document.querySelectorAll('#'+id+' [data-j]').forEach(s=>{const b=document.createElement('button');b.type='button';b.textContent=s.dataset.j;b.onclick=()=>s.scrollIntoView({behavior:doux});J.append(b)});J.hidden=!J.children.length;
+ if(monte){const y=document.querySelector('header').getBoundingClientRect().bottom+scrollY;if(scrollY>y)scrollTo(0,y)}}
+T.forEach((t,i)=>{t.onclick=()=>ouvre(t.getAttribute('aria-controls'),1);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=T[(i+d+T.length)%T.length];n.focus();n.click()}}});
+H.onclick=()=>scrollTo({top:0,behavior:doux});addEventListener('scroll',()=>H.classList.toggle('on',scrollY>500),{passive:true});
+ouvre('midi');
+</script>
+</body></html>
